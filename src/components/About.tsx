@@ -37,7 +37,7 @@ export default function About() {
                 <strong>Azhar Barbershop</strong> merupakan tempat potong rambut profesional dengan pelayanan terbaik, suasana super nyaman, dan barber-barber berpengalaman yang penuh dedikasi. Kami memahami bahwa gaya rambut adalah cerminan dari identitas dan kepribadian Anda.
               </p>
               <p>
-                Didirikan sejak tahun 2020 di Bandung, kami selalu konsisten menjaga kualitas pengerjaan, keramahan staf, serta kebersihan ruangan kerja untuk memastikan setiap kunjungan Anda menjadi pengalaman relaksasi yang istimewa.
+                Didirikan sejak tahun 2020 di Karawang, kami selalu konsisten menjaga kualitas pengerjaan, keramahan staf, serta kebersihan ruangan kerja untuk memastikan setiap kunjungan Anda menjadi pengalaman relaksasi yang istimewa.
               </p>
               <p>
                 Azhar Barbershop adalah pilihan terbaik bagi Anda yang mendambakan kepuasan sejati dari potongan rambut berkualitas premium dengan harga yang tetap terjangkau.
